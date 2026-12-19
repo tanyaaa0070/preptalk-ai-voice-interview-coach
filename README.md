@@ -14,9 +14,9 @@
 
 ## Live Demo
 
-- **Frontend (Vercel):** `<add-your-vercel-url-after-deploy>`
-- **Backend API (Render):** `<add-your-render-url-after-deploy>/api/health`
-- **API Documentation (Swagger UI):** `<add-your-render-url-after-deploy>/docs`
+- **Frontend (Vercel):** https://preptalk-ai-voice-interview-coachh.vercel.app
+- **Backend API (Render):** https://preptalk-ai-voice-interview-coach.onrender.com/api/health
+- **API Documentation (Swagger UI):** https://preptalk-ai-voice-interview-coach.onrender.com/docs
 
 ---
 
